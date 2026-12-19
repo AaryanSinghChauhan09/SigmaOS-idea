@@ -1,6 +1,6 @@
 ---
 name: sigmaos-idea-maintenance
-description: Maintain SigmaOS-idea (sigmaos): JetBrains IDE launcher.
+description: "Maintain SigmaOS-idea (sigmaos): JetBrains IDE launcher."
 ---
 
 # SigmaOS-idea Maintenance & Parity Skill
