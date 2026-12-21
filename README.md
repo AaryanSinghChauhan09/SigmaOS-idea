@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `idea_launcher`
 
+## CLI
+
+```
+sigmaos-idea — SigmaOS JetBrains IDE launcher launcher
+
+Usage: sigmaos-idea [app-args...]
+
+Candidates (first available wins): idea:idea.sh:toolbox
+Set SIGMAOS_IDEA_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
