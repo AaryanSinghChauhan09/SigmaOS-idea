@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  idea_launcher
+- Provides:  `idea_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
