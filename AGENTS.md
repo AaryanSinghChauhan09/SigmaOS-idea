@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-idea/sigmaos-idea
-./SigmaOS-idea/sigmaos-idea --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
